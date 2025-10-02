@@ -2,7 +2,8 @@
   <div id="app">
     <!-- 显示页面标题，表明这是一个演示自定义文件上传下载预览功能的demo页面 -->
     <h1>自定义文件上传下载预览 Demo 页面</h1>
-    <p>此页面展示了自定义文件上传下载预览功能。下面是使用 UploadVideo 组件，通过 v-model 双向绑定 videoFiles 变量，实现视频文件的上传和显示。</p>
+    <p>此页面展示了自定义文件上传下载预览功能。
+      下面是使用 UploadVideo 组件，通过 v-model 双向绑定 videoFiles 变量，实现视频文件的上传和显示。</p>
     <UploadVideo v-model="videoFiles" />
     <br>
     <br>
